@@ -1,0 +1,101 @@
+location,state,district,latitude,longitude,population,poverty_index,vulnerability_index,children_percentage,elderly_percentage,population_density
+Village A1,Tamil Nadu,District 01,8.1,74.2,31072,45,12,20,16,3386
+Village A2,Karnataka,District 02,8.52,74.2,10208,52,94,23,10,285
+Village A3,Maharashtra,District 03,8.94,74.2,27647,57,69,25,9,1911
+Village A4,West Bengal,District 04,9.36,74.2,39718,40,58,28,17,348
+Village A5,Telangana,District 05,9.78,74.2,12256,46,83,31,20,2464
+Village A6,Tamil Nadu,District 06,10.2,74.2,38639,33,75,23,17,2199
+Village A7,Karnataka,District 07,10.62,74.2,30828,90,46,31,14,3302
+Village A8,Maharashtra,District 08,11.04,74.2,22807,51,93,19,14,3248
+Village A9,West Bengal,District 09,11.46,74.2,19170,61,74,22,19,2178
+Village A10,Telangana,District 10,11.88,74.2,20399,41,17,26,8,3402
+Village A11,Tamil Nadu,District 11,12.3,74.2,18364,89,30,16,11,908
+Village A12,Karnataka,District 12,12.72,74.2,12256,65,50,18,10,1978
+Village A13,Maharashtra,District 13,13.14,74.2,16601,24,47,25,15,3729
+Village A14,West Bengal,District 14,13.56,74.2,9373,39,63,21,13,3938
+Village A15,Telangana,District 15,13.98,74.2,26055,68,51,12,19,3110
+Village A16,Tamil Nadu,District 16,14.4,74.2,29502,46,95,12,13,1619
+Village A17,Karnataka,District 17,14.82,74.2,31124,42,39,32,9,2099
+Village A18,Maharashtra,District 18,15.24,74.2,8957,69,82,12,10,3978
+Village A19,West Bengal,District 19,15.66,74.2,30168,18,18,22,8,807
+Village A20,Telangana,District 20,16.08,74.2,22978,85,93,18,12,3192
+Village A21,Tamil Nadu,District 01,8.1,75.95,33663,35,32,25,6,3646
+Village A22,Karnataka,District 02,8.52,75.95,22564,77,79,29,19,3332
+Village A23,Maharashtra,District 03,8.94,75.95,13202,68,56,28,15,662
+Village A24,West Bengal,District 04,9.36,75.95,29192,58,32,23,19,990
+Village A25,Telangana,District 05,9.78,75.95,8461,21,65,14,9,3806
+Village A26,Tamil Nadu,District 06,10.2,75.95,21070,63,42,15,19,209
+Village B1,Karnataka,District 07,10.62,75.95,9090,24,92,24,17,1351
+Village B2,Maharashtra,District 08,11.04,75.95,27091,45,57,20,7,3534
+Village B3,West Bengal,District 09,11.46,75.95,26224,66,72,15,16,798
+Village B4,Telangana,District 10,11.88,75.95,17338,72,29,32,14,1788
+Village B5,Tamil Nadu,District 11,12.3,75.95,9679,16,57,13,9,1525
+Village B6,Karnataka,District 12,12.72,75.95,31046,75,44,32,19,2862
+Village B7,Maharashtra,District 13,13.14,75.95,32515,36,17,21,7,1756
+Village B8,West Bengal,District 14,13.56,75.95,11044,88,87,26,17,2285
+Village B9,Telangana,District 15,13.98,75.95,33127,65,76,28,7,1226
+Village B10,Tamil Nadu,District 16,14.4,75.95,24492,57,13,30,18,956
+Village B11,Karnataka,District 17,14.82,75.95,11184,67,64,28,15,2543
+Village B12,Maharashtra,District 18,15.24,75.95,11859,20,29,16,18,1184
+Village B13,West Bengal,District 19,15.66,75.95,35903,33,18,21,20,2897
+Village B14,Telangana,District 20,16.08,75.95,17656,75,33,14,13,1860
+Village B15,Tamil Nadu,District 01,8.1,77.7,19276,81,93,31,19,2515
+Village B16,Karnataka,District 02,8.52,77.7,24800,32,84,18,18,3747
+Village B17,Maharashtra,District 03,8.94,77.7,29741,29,29,20,14,3326
+Village B18,West Bengal,District 04,9.36,77.7,21340,45,17,26,5,2792
+Village B19,Telangana,District 05,9.78,77.7,11346,46,16,18,19,2865
+Village B20,Tamil Nadu,District 06,10.2,77.7,17314,31,90,14,11,2326
+Village B21,Karnataka,District 07,10.62,77.7,37693,57,75,24,17,1048
+Village B22,Maharashtra,District 08,11.04,77.7,28593,70,84,13,15,3516
+Village B23,West Bengal,District 09,11.46,77.7,30697,43,31,31,19,473
+Village B24,Telangana,District 10,11.88,77.7,17600,38,70,16,19,3126
+Village B25,Tamil Nadu,District 11,12.3,77.7,26384,38,95,29,12,3474
+Village B26,Karnataka,District 12,12.72,77.7,13684,22,42,22,11,1491
+Village C1,Maharashtra,District 13,13.14,77.7,15229,47,15,16,15,1501
+Village C2,West Bengal,District 14,13.56,77.7,26967,86,78,14,16,3330
+Village C3,Telangana,District 15,13.98,77.7,35571,70,73,19,11,867
+Village C4,Tamil Nadu,District 16,14.4,77.7,19542,45,88,20,15,2486
+Village C5,Karnataka,District 17,14.82,77.7,21519,21,38,19,5,2941
+Village C6,Maharashtra,District 18,15.24,77.7,25835,19,79,12,8,1599
+Village C7,West Bengal,District 19,15.66,77.7,8693,24,50,24,16,2590
+Village C8,Telangana,District 20,16.08,77.7,19581,56,93,19,17,648
+Village C9,Tamil Nadu,District 01,8.1,79.45,36682,31,94,23,9,3413
+Village C10,Karnataka,District 02,8.52,79.45,20922,52,47,22,9,345
+Village C11,Maharashtra,District 03,8.94,79.45,23179,61,40,17,7,3318
+Village C12,West Bengal,District 04,9.36,79.45,27095,88,42,14,10,3365
+Village C13,Telangana,District 05,9.78,79.45,19586,26,27,32,12,3803
+Village C14,Tamil Nadu,District 06,10.2,79.45,39287,75,18,18,11,2560
+Village C15,Karnataka,District 07,10.62,79.45,10856,34,13,17,7,3716
+Village C16,Maharashtra,District 08,11.04,79.45,26365,53,56,17,11,579
+Village C17,West Bengal,District 09,11.46,79.45,14297,70,90,24,20,320
+Village C18,Telangana,District 10,11.88,79.45,30635,18,24,19,11,3301
+Village C19,Tamil Nadu,District 11,12.3,79.45,8911,78,68,23,9,1566
+Village C20,Karnataka,District 12,12.72,79.45,11855,22,50,26,5,869
+Village C21,Maharashtra,District 13,13.14,79.45,8744,32,41,18,19,342
+Village C22,West Bengal,District 14,13.56,79.45,27005,42,48,18,5,3373
+Village C23,Telangana,District 15,13.98,79.45,28416,33,77,22,9,2909
+Village C24,Tamil Nadu,District 16,14.4,79.45,28322,45,64,27,11,2343
+Village C25,Karnataka,District 17,14.82,79.45,9066,67,63,20,18,3123
+Village C26,Maharashtra,District 18,15.24,79.45,12268,88,66,27,17,252
+Village D1,West Bengal,District 19,15.66,79.45,11634,54,37,24,7,397
+Village D2,Telangana,District 20,16.08,79.45,36172,17,52,22,15,3005
+Village D3,Tamil Nadu,District 01,8.1,81.2,20444,40,47,20,15,1250
+Village D4,Karnataka,District 02,8.52,81.2,8290,78,29,19,17,3376
+Village D5,Maharashtra,District 03,8.94,81.2,32371,89,51,32,19,187
+Village D6,West Bengal,District 04,9.36,81.2,30379,17,40,20,13,2401
+Village D7,Telangana,District 05,9.78,81.2,13659,60,42,21,17,1852
+Village D8,Tamil Nadu,District 06,10.2,81.2,35609,15,11,15,18,3910
+Village D9,Karnataka,District 07,10.62,81.2,30843,42,80,19,10,1830
+Village D10,Maharashtra,District 08,11.04,81.2,9737,58,67,24,7,3121
+Village D11,West Bengal,District 09,11.46,81.2,13692,36,78,27,16,3620
+Village D12,Telangana,District 10,11.88,81.2,38090,27,20,22,9,3718
+Village D13,Tamil Nadu,District 11,12.3,81.2,10391,66,42,20,17,3018
+Village D14,Karnataka,District 12,12.72,81.2,19902,38,40,27,20,1297
+Village D15,Maharashtra,District 13,13.14,81.2,28726,86,13,29,10,3192
+Village D16,West Bengal,District 14,13.56,81.2,21498,88,92,23,19,358
+Village D17,Telangana,District 15,13.98,81.2,35168,77,76,13,18,3864
+Village D18,Tamil Nadu,District 16,14.4,81.2,26698,77,48,29,19,3643
+Village D19,Karnataka,District 17,14.82,81.2,30059,75,60,23,13,467
+Village D20,Maharashtra,District 18,15.24,81.2,24331,31,29,13,10,1891
+Village D21,West Bengal,District 19,15.66,81.2,29735,19,69,20,6,3100
+Village D22,Telangana,District 20,16.08,81.2,29210,58,81,18,20,3213

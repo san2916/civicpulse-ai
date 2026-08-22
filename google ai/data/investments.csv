@@ -1,0 +1,101 @@
+location,sector,investment_amount,investment_year,project_count
+Village A1,Digital Connectivity,466,2025,0
+Village A2,Electricity,387,2023,6
+Village A3,Transportation,176,2021,1
+Village A4,Healthcare,478,2025,3
+Village A5,Agriculture,74,2024,1
+Village A6,Public Safety,63,2025,4
+Village A7,Transportation,170,2024,4
+Village A8,Housing,435,2023,1
+Village A9,Roads,482,2024,5
+Village A10,Public Safety,440,2024,7
+Village A11,Digital Connectivity,174,2023,0
+Village A12,Roads,170,2023,1
+Village A13,Healthcare,309,2022,5
+Village A14,Electricity,298,2023,7
+Village A15,Sanitation,62,2022,2
+Village A16,Electricity,175,2023,5
+Village A17,Sanitation,449,2022,0
+Village A18,Public Safety,104,2022,0
+Village A19,Healthcare,38,2022,3
+Village A20,Public Safety,428,2022,1
+Village A21,Healthcare,469,2025,2
+Village A22,Water,466,2025,2
+Village A23,Transportation,261,2024,0
+Village A24,Housing,291,2024,4
+Village A25,Agriculture,273,2025,7
+Village A26,Healthcare,184,2022,7
+Village B1,Housing,455,2025,5
+Village B2,Sanitation,415,2021,1
+Village B3,Healthcare,255,2024,1
+Village B4,Education,352,2021,5
+Village B5,Public Safety,157,2025,7
+Village B6,Public Safety,349,2023,3
+Village B7,Transportation,67,2023,3
+Village B8,Education,390,2024,0
+Village B9,Transportation,311,2025,0
+Village B10,Water,142,2023,3
+Village B11,Roads,429,2022,1
+Village B12,Water,187,2025,7
+Village B13,Transportation,321,2025,4
+Village B14,Education,244,2022,7
+Village B15,Digital Connectivity,278,2024,7
+Village B16,Healthcare,363,2023,6
+Village B17,Transportation,255,2025,3
+Village B18,Sanitation,181,2025,4
+Village B19,Water,423,2024,1
+Village B20,Healthcare,261,2025,2
+Village B21,Electricity,231,2023,4
+Village B22,Agriculture,149,2024,8
+Village B23,Water,117,2022,0
+Village B24,Sanitation,24,2022,2
+Village B25,Roads,146,2023,5
+Village B26,Digital Connectivity,192,2025,7
+Village C1,Electricity,158,2024,8
+Village C2,Agriculture,225,2023,6
+Village C3,Water,329,2021,2
+Village C4,Agriculture,356,2023,2
+Village C5,Education,133,2025,7
+Village C6,Roads,115,2024,4
+Village C7,Sanitation,347,2025,5
+Village C8,Agriculture,373,2021,7
+Village C9,Healthcare,492,2024,8
+Village C10,Roads,30,2022,7
+Village C11,Water,387,2023,4
+Village C12,Education,431,2025,0
+Village C13,Water,176,2023,6
+Village C14,Public Safety,329,2024,2
+Village C15,Roads,267,2021,3
+Village C16,Agriculture,65,2025,0
+Village C17,Transportation,483,2021,7
+Village C18,Water,21,2022,4
+Village C19,Public Safety,245,2022,3
+Village C20,Agriculture,323,2024,3
+Village C21,Healthcare,262,2021,5
+Village C22,Sanitation,182,2025,7
+Village C23,Electricity,291,2023,4
+Village C24,Housing,110,2024,3
+Village C25,Housing,493,2023,1
+Village C26,Education,143,2023,8
+Village D1,Sanitation,285,2024,1
+Village D2,Public Safety,148,2024,5
+Village D3,Electricity,443,2025,5
+Village D4,Agriculture,251,2023,2
+Village D5,Agriculture,109,2023,0
+Village D6,Transportation,106,2024,7
+Village D7,Agriculture,178,2023,2
+Village D8,Education,341,2024,3
+Village D9,Transportation,475,2025,7
+Village D10,Roads,30,2023,4
+Village D11,Sanitation,347,2024,8
+Village D12,Education,437,2025,7
+Village D13,Public Safety,51,2021,8
+Village D14,Digital Connectivity,355,2024,7
+Village D15,Water,217,2024,0
+Village D16,Sanitation,167,2024,8
+Village D17,Sanitation,394,2025,3
+Village D18,Sanitation,488,2022,6
+Village D19,Agriculture,271,2022,8
+Village D20,Water,213,2025,3
+Village D21,Sanitation,126,2023,1
+Village D22,Public Safety,304,2025,0

@@ -1,0 +1,101 @@
+project_id,location,category,project_name,estimated_cost_crore,estimated_beneficiaries,status
+PRJ-0001,Village A1,Agriculture,Community Development Initiative,38,4857,Completed
+PRJ-0002,Village A2,Housing,Community Development Initiative,28,15579,Completed
+PRJ-0003,Village A3,Sanitation,Community Development Initiative,8,19005,In Progress
+PRJ-0004,Village A4,Transportation,Community Development Initiative,37,15176,Recommended
+PRJ-0005,Village A5,Public Safety,Community Development Initiative,29,23804,Completed
+PRJ-0006,Village A6,Roads,Community Development Initiative,44,16316,Completed
+PRJ-0007,Village A7,Transportation,Community Development Initiative,25,4614,Recommended
+PRJ-0008,Village A8,Sanitation,Community Development Initiative,9,9490,Approved
+PRJ-0009,Village A9,Sanitation,Community Development Initiative,50,19093,Recommended
+PRJ-0010,Village A10,Sanitation,Community Development Initiative,14,23481,Approved
+PRJ-0011,Village A11,Roads,Community Development Initiative,20,14395,In Progress
+PRJ-0012,Village A12,Transportation,Community Development Initiative,47,15761,Approved
+PRJ-0013,Village A13,Electricity,Community Development Initiative,31,12294,Completed
+PRJ-0014,Village A14,Sanitation,Community Development Initiative,15,6246,Recommended
+PRJ-0015,Village A15,Water,Community Development Initiative,42,22269,Approved
+PRJ-0016,Village A16,Healthcare,Community Development Initiative,16,14365,Approved
+PRJ-0017,Village A17,Transportation,Community Development Initiative,51,14469,Recommended
+PRJ-0018,Village A18,Agriculture,Community Development Initiative,36,13272,In Progress
+PRJ-0019,Village A19,Transportation,Community Development Initiative,27,21040,Recommended
+PRJ-0020,Village A20,Agriculture,Community Development Initiative,18,19939,Completed
+PRJ-0021,Village A21,Water,Community Development Initiative,40,8640,Completed
+PRJ-0022,Village A22,Healthcare,Community Development Initiative,33,7341,Approved
+PRJ-0023,Village A23,Agriculture,Community Development Initiative,34,23695,Recommended
+PRJ-0024,Village A24,Housing,Community Development Initiative,39,18939,In Progress
+PRJ-0025,Village A25,Water,Community Development Initiative,42,11037,Approved
+PRJ-0026,Village A26,Education,Community Development Initiative,49,17906,Completed
+PRJ-0027,Village B1,Public Safety,Community Development Initiative,12,5729,Completed
+PRJ-0028,Village B2,Agriculture,Community Development Initiative,46,3804,In Progress
+PRJ-0029,Village B3,Healthcare,Community Development Initiative,38,10346,Recommended
+PRJ-0030,Village B4,Education,Community Development Initiative,13,2146,Recommended
+PRJ-0031,Village B5,Water,Community Development Initiative,51,21536,Approved
+PRJ-0032,Village B6,Agriculture,Community Development Initiative,35,11528,Completed
+PRJ-0033,Village B7,Housing,Community Development Initiative,26,2289,In Progress
+PRJ-0034,Village B8,Digital Connectivity,Community Development Initiative,28,12255,Completed
+PRJ-0035,Village B9,Digital Connectivity,Community Development Initiative,11,7928,In Progress
+PRJ-0036,Village B10,Electricity,Community Development Initiative,17,15462,Recommended
+PRJ-0037,Village B11,Roads,Community Development Initiative,30,19903,Completed
+PRJ-0038,Village B12,Public Safety,Community Development Initiative,16,1283,In Progress
+PRJ-0039,Village B13,Housing,Community Development Initiative,27,13667,Recommended
+PRJ-0040,Village B14,Electricity,Community Development Initiative,42,2553,In Progress
+PRJ-0041,Village B15,Electricity,Community Development Initiative,26,10135,In Progress
+PRJ-0042,Village B16,Water,Community Development Initiative,52,15866,In Progress
+PRJ-0043,Village B17,Sanitation,Community Development Initiative,54,22924,In Progress
+PRJ-0044,Village B18,Digital Connectivity,Community Development Initiative,9,11357,Approved
+PRJ-0045,Village B19,Digital Connectivity,Community Development Initiative,34,21831,Approved
+PRJ-0046,Village B20,Digital Connectivity,Community Development Initiative,39,18681,Recommended
+PRJ-0047,Village B21,Education,Community Development Initiative,41,1941,Approved
+PRJ-0048,Village B22,Transportation,Community Development Initiative,19,18591,Approved
+PRJ-0049,Village B23,Roads,Community Development Initiative,35,13505,Completed
+PRJ-0050,Village B24,Healthcare,Community Development Initiative,40,16830,Completed
+PRJ-0051,Village B25,Housing,Community Development Initiative,23,12210,Completed
+PRJ-0052,Village B26,Roads,Community Development Initiative,11,5123,Completed
+PRJ-0053,Village C1,Agriculture,Community Development Initiative,54,23949,Approved
+PRJ-0054,Village C2,Public Safety,Community Development Initiative,37,8629,Completed
+PRJ-0055,Village C3,Transportation,Community Development Initiative,42,20735,In Progress
+PRJ-0056,Village C4,Sanitation,Community Development Initiative,25,2041,Completed
+PRJ-0057,Village C5,Education,Community Development Initiative,56,13318,Approved
+PRJ-0058,Village C6,Roads,Community Development Initiative,28,14228,Completed
+PRJ-0059,Village C7,Housing,Community Development Initiative,52,20050,In Progress
+PRJ-0060,Village C8,Education,Community Development Initiative,27,17840,In Progress
+PRJ-0061,Village C9,Public Safety,Community Development Initiative,40,6374,Recommended
+PRJ-0062,Village C10,Public Safety,Community Development Initiative,32,21413,In Progress
+PRJ-0063,Village C11,Healthcare,Community Development Initiative,55,24010,Approved
+PRJ-0064,Village C12,Electricity,Community Development Initiative,53,22628,Approved
+PRJ-0065,Village C13,Healthcare,Community Development Initiative,13,19143,Recommended
+PRJ-0066,Village C14,Housing,Community Development Initiative,35,18919,Completed
+PRJ-0067,Village C15,Healthcare,Community Development Initiative,13,10502,In Progress
+PRJ-0068,Village C16,Digital Connectivity,Community Development Initiative,17,3297,Approved
+PRJ-0069,Village C17,Education,Community Development Initiative,8,22469,Approved
+PRJ-0070,Village C18,Transportation,Community Development Initiative,45,13054,Completed
+PRJ-0071,Village C19,Education,Community Development Initiative,60,13364,Approved
+PRJ-0072,Village C20,Healthcare,Community Development Initiative,35,14072,Completed
+PRJ-0073,Village C21,Digital Connectivity,Community Development Initiative,60,1291,Recommended
+PRJ-0074,Village C22,Transportation,Community Development Initiative,26,23801,Approved
+PRJ-0075,Village C23,Electricity,Community Development Initiative,28,4688,Approved
+PRJ-0076,Village C24,Water,Community Development Initiative,23,18428,Recommended
+PRJ-0077,Village C25,Sanitation,Community Development Initiative,22,17092,Recommended
+PRJ-0078,Village C26,Transportation,Community Development Initiative,8,17805,Recommended
+PRJ-0079,Village D1,Education,Community Development Initiative,27,13671,Recommended
+PRJ-0080,Village D2,Transportation,Community Development Initiative,19,14049,Approved
+PRJ-0081,Village D3,Public Safety,Community Development Initiative,34,14893,Recommended
+PRJ-0082,Village D4,Education,Community Development Initiative,49,24815,Completed
+PRJ-0083,Village D5,Agriculture,Community Development Initiative,44,3786,Completed
+PRJ-0084,Village D6,Healthcare,Community Development Initiative,8,23643,Completed
+PRJ-0085,Village D7,Education,Community Development Initiative,55,23829,Completed
+PRJ-0086,Village D8,Transportation,Community Development Initiative,27,16104,In Progress
+PRJ-0087,Village D9,Education,Community Development Initiative,51,23397,Recommended
+PRJ-0088,Village D10,Digital Connectivity,Community Development Initiative,26,3944,In Progress
+PRJ-0089,Village D11,Education,Community Development Initiative,50,7819,Recommended
+PRJ-0090,Village D12,Healthcare,Community Development Initiative,51,18096,In Progress
+PRJ-0091,Village D13,Roads,Community Development Initiative,11,19892,Completed
+PRJ-0092,Village D14,Healthcare,Community Development Initiative,11,16360,Recommended
+PRJ-0093,Village D15,Agriculture,Community Development Initiative,34,22818,Completed
+PRJ-0094,Village D16,Water,Community Development Initiative,14,24503,Recommended
+PRJ-0095,Village D17,Water,Community Development Initiative,10,17341,Recommended
+PRJ-0096,Village D18,Electricity,Community Development Initiative,11,16557,In Progress
+PRJ-0097,Village D19,Education,Community Development Initiative,36,20201,In Progress
+PRJ-0098,Village D20,Healthcare,Community Development Initiative,21,5096,Completed
+PRJ-0099,Village D21,Sanitation,Community Development Initiative,40,12233,Approved
+PRJ-0100,Village D22,Healthcare,Community Development Initiative,54,12736,Approved
